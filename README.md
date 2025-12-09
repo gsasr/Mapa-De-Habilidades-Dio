@@ -152,9 +152,8 @@ Se seu negócio quer transformar a área de Pessoas em um centro de impacto, pos
 
 # Anexos
 
-<img width="1527" height="706" alt="image" src="https://github.com/user-attachments/assets/049b9aac-27ac-40ad-8c8a-122fb67e697b" />
-
-<img width="2114" height="875" alt="image" src="https://github.com/user-attachments/assets/f50b36e8-e041-49c6-af7c-0c5850fa2bf0" />
+![Habilidades 1](./assets/imagem1.png)
+![Habilidades 2](./assets/imagem2.png)
 
 [mapa_habilidades_dio_gsr.pdf](https://github.com/user-attachments/files/24061464/mapa_habilidades_dio_gsr.pdf)
 
