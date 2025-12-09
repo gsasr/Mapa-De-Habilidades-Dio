@@ -154,8 +154,6 @@ Se seu negócio quer transformar a área de Pessoas em um centro de impacto, pos
 
 ![Habilidades 1](./main/mapa1.png)
 ![Habilidades 2](./main/mapa2.png)
-
-[mapa_habilidades_dio_gsr.pdf](https://github.com/user-attachments/files/24061464/mapa_habilidades_dio_gsr.pdf)
-
+[Download do PDF](./assets/mapa_habilidades_dio_gsr.pdf)
 
 ```
